@@ -1,0 +1,15 @@
+{
+  "repo": 1,
+  "name": "simppt",
+  "what": "超簡單零依賴的單檔 Markdown 簡報播放器",
+  "kind": "service",
+  "work": {
+    "guide": "CLAUDE.md",
+    "run": "npm start",
+    "test": "npm test"
+  },
+  "box": {
+    "node": "22",
+    "start": "node server.js"
+  }
+}
